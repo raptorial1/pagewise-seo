@@ -1,0 +1,265 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Pagewise · SEO workspace</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#153d34;font:15px/1.5 system-ui,sans-serif;--line:#dce4dc;--green:#145948;--muted:#536962}
+main,header>div{max-width:1130px;margin:auto;padding:0 32px}header{background:#103e34;color:white}header>div,.row,nav,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header>div{min-height:76px}header strong{font-size:22px;letter-spacing:-1px}header small{color:#c5e2d5}svg{vertical-align:middle}
+.right{margin-left:auto}.chip,small,.label{font-size:12px;font-weight:600}.chip{display:inline-block;padding:4px 10px;border-radius:6px;background:#e8f1ed;color:#21664f}.label{text-transform:uppercase;letter-spacing:1.4px;color:#547068}
+button,input,select,.button{font:inherit;border:1px solid #cad7cf;border-radius:9px;background:white;color:inherit;padding:10px 15px;cursor:pointer;font-weight:550}
+button:hover,.button:hover,select:hover{background:#eef4e8}button:disabled{opacity:.55;cursor:wait}header button,header .button{background:transparent;border-color:#50786b;font-size:14px}header button:hover,header .button:hover{background:#25594b}
+:focus-visible,.button:focus-within{outline:3px solid #d79931;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(33px,4.2vw,48px)/1.15 Georgia,serif;letter-spacing:-1.6px}h2{font-size:21px;letter-spacing:-.55px}h3{font-size:16px}p{color:var(--muted)}.intro{margin:38px 0 24px}.intro p{margin:8px 0 19px}
+form{padding:8px;background:white;border:1px solid #cedbd2;border-radius:14px;box-shadow:0 4px 12px #132e2507}
+input[type=text]{flex:1;min-width:160px;border:0;cursor:text;font-weight:400;padding:10px;font-size:16px}
+.primary{background:var(--green);color:white;border-color:transparent;padding:13px 22px}.primary:hover{background:#0d4436}header .lime{background:#c7ef86;color:#123f34;border-color:transparent}header .lime:hover{background:#dcffac}
+.hide{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+[hidden]{display:none!important}#notice{color:#913a21;margin-top:9px}#notice:empty{display:none}
+#title{overflow-wrap:anywhere}#meta{font-size:13px;margin-top:4px}
+.grid{display:grid;grid-template-columns:1fr 1.1fr;gap:18px;margin:20px 0 24px}
+.card,details{border-radius:16px;border:1px solid var(--line);background:white;padding:23px;min-width:0;overflow-wrap:anywhere}
+.score{background:#123f34;color:white;border-color:transparent;position:relative;overflow:hidden}
+.score .label,.score p{color:#c1d8ce}.score strong{font-size:44px;line-height:1.2;letter-spacing:-2px;margin-right:6px}.score .row{align-items:baseline}
+.bar{display:flex;gap:3px;height:9px;overflow:hidden;border-radius:8px;margin:19px 0 12px}
+.dot{display:inline-block;border-radius:50%;width:9px;height:9px;margin-right:6px}
+#legend{font-size:13px;gap:18px}.result{font-size:20px;color:#3049a0;line-height:1.3;margin:6px 0}.preview{font-size:14px}
+nav{gap:24px;border-bottom:1px solid #cddad2;margin:10px 0 18px}
+nav button{background:none;padding:12px 0;border:none;border-bottom:3px solid transparent;border-radius:0;color:#536860}
+nav button[aria-selected=true]{border-color:var(--green);color:var(--green)}
+details{margin:10px 0;padding:0;border-radius:12px}summary{cursor:pointer;padding:17px 20px;display:flex;align-items:center;gap:14px;font-weight:600}summary::-webkit-details-marker{display:none}
+summary:after{content:'+';margin-left:auto;font-size:22px;font-weight:400}details[open] summary:after{content:'−'}
+.inside{padding:0 22px 21px}.inside p{margin:6px 0 12px}.evidence{padding:12px 15px;background:#f5f7f4;font:13px/1.6 monospace;border-radius:7px;white-space:pre-wrap}
+.High,.Critical{background:#ffe5df;color:#932e21}.Medium{background:#fff0cf;color:#79510c}.Low{background:#e9eef8;color:#354f80}
+a{color:#146551}#content{padding-bottom:30px}#content .card{margin:12px 0}#content h3+p{margin-top:6px}.warn{border-left:5px solid #eab755}footer{border-top:1px solid var(--line);padding:20px 0 50px;color:var(--muted);font-size:13px}
+#history{max-width:230px}.micro{font-size:13px;padding:8px 13px}.button{display:inline-flex;align-items:center}
+@media(max-width:720px){main,header>div{padding:0 16px}header>div{gap:8px;padding-block:14px}header small{display:none}header button,header .button{font-size:12px;padding:8px}.grid{grid-template-columns:1fr;gap:10px}nav{gap:14px;font-size:14px}form input[type=text]{flex-basis:100%}form button{flex:1}summary{font-size:14px;padding:14px;gap:8px}.card{padding:17px}.right{margin-left:0}header .right{margin-left:auto}.intro{margin-top:26px}#history{max-width:100%}.row{gap:8px}#heading{width:100%}#legend{gap:10px}}
+@media print{header,.intro,button,nav,select,footer,details:not([open]){display:none!important}body{background:white;font-size:11pt}main{padding:0}.card,details{break-inside:avoid}.score{background:white;color:#153d34}.score .label,.score p{color:#153d34}#content h2{break-after:avoid}#content{overflow-wrap:anywhere}.grid{display:block}#content{padding:0}}
+</style></head><body>
+<header><div><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="#c7ef86" d="M2 25V13h6v12zm10 0V7h6v18zm10 0V1h6v24z"/><path stroke="#c7ef86" stroke-width="2" d="M2 29h26"/></svg><strong>Pagewise</strong><small>SEO workspace</small>
+<button id="demo" class="right">Example</button><label class="button lime">Import JSON<input id="load" type="file" class="hide" accept=".json" multiple></label></div></header>
+<main><section class="intro">
+<h1>What should you fix first?</h1><p id="lead">Explore the example or import one or more review.json files. Your files stay in this tab.</p>
+<form hidden id="scan"><input id="url" aria-label="Page address" type="text" placeholder="Enter a page URL, e.g. example.com" required>
+<label class="button micro" id="attach"><span id="fileLabel">+ Saved HTML</span><input type="file" class="hide" id="file" accept=".html,.htm"></label><button type="button" id="clear" hidden>Clear</button><button class="primary" id="go">Run review →</button></form>
+<p id="notice" role="status"></p></section>
+<div class="row"><div id="heading"><div class="row"><span id="kind" class="chip"></span><h2 id="title"></h2></div><p id="meta"></p></div>
+<select aria-label="Review history" id="history" class="right" hidden></select><button id="save" class="micro">↓ JSON</button><button id="print" class="micro">Print / PDF</button></div>
+<div class="grid"><section class="card score"><div class="label">Review summary</div><div class="row"><strong id="count"></strong><span id="checks"></span></div><div id="bar" class="bar"></div><div class="row" id="legend"></div></section>
+<section class="card preview"><div class="label">Search preview · illustration</div><p style="margin-top:12px" id="address"></p><div class="result" id="headline"></div><p id="description"></p></section></div>
+<nav aria-label="Review sections"><button>Findings</button><button>Google AI search</button><button>Changes</button><button>Coverage</button></nav>
+<div id="content"></div>
+<footer>Source HTML review · No ranking or traffic estimates. Google may rewrite titles and snippets. Export before closing this tab to keep your work.</footer></main>
+<script>
+const live=false
+const sample={"url": "https://trail.example/field-notes", "source": "file", "status_code": null, "headers_available": false, "facts": {"title": "Field notes", "title_length": 11, "title_count": 1, "meta_description": "", "meta_description_length": 0, "h1": ["Choosing a pack for a day hike"], "h1_count": 1, "heading_level_skips": 0, "template_heading_level_skips": 0, "canonical": null, "canonical_status": "missing", "canonical_note": null, "meta_robots": "robots: max-snippet:0", "x_robots_tag": null, "x_robots_other_agents": [], "hreflang_count": 0, "lang": "en", "has_doctype": true, "meta_charset": "utf-8", "header_charset": null, "has_viewport": true, "images": {"total": 1, "content_total": 1, "control_total": 0, "decorative_total": 0, "missing_alt": 1, "control_missing_alt": 0, "decorative_missing_alt": 0, "empty_alt": 0, "missing_dimensions": 0, "first_image_lazy": false}, "links": {"total": 1, "without_text": 0, "generic_anchor": 1, "http_on_https": 0}, "mixed_content": 0, "url": {"length": 33, "query_params": []}, "html_bytes": 537, "dom": {"nodes": 11, "max_depth": 3, "max_children": 4, "widest_element": "body"}, "open_graph": {}, "jsonld_blocks": 0, "jsonld_invalid": 0, "word_count": 41, "words_measured": true, "title_relevance": 0.0, "description_relevance": null}, "findings": [{"id": "missing-meta-description", "severity": "Medium", "message": "The page has no meta description. Search engines write their own snippet when none is given.", "evidence": "no \u003cmeta name=\"description\"> with content", "action": "Summarize the specific offer or answer in one or two sentences. Check the published description. Google may choose other snippet text.", "priority": "Improve"}, {"id": "missing-canonical", "severity": "Medium", "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.", "evidence": "no \u003clink rel=\"canonical\"> with an href", "action": "Choose the preferred public URL. If duplicates exist, align their canonical links and confirm Google\u2019s choice in URL Inspection.", "priority": "Improve"}, {"id": "images-missing-alt", "severity": "Medium", "message": "Some content images have no alt attribute. Screen readers and image search rely on alt text. An empty alt is correct for decorative images.", "evidence": "1 of 1 content images: /trail.jpg", "count": 1, "action": "Describe what each informative image contributes. Leave purely decorative alternatives empty.", "priority": "Improve"}, {"id": "missing-open-graph", "severity": "Medium", "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.", "evidence": "no og:title and no og:image", "action": "If social sharing matters, add a descriptive title, image and URL. Test the link preview.", "priority": "Improve"}, {"id": "title-too-short", "severity": "Medium", "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.", "evidence": "11 characters: Field notes", "action": "Check whether the title distinguishes this page. Keep it if it already does. Length alone is not a ranking signal.", "priority": "Editorial review"}, {"id": "thin-content", "severity": "Medium", "message": "The page has fewer than 200 words of visible body text. Google has no minimum word count, so this is not a ranking rule. Check that the page fully answers what a visitor came for.", "evidence": "41 words of visible body text", "action": "Check whether readers can complete their task. Add missing evidence or practical details only if useful. No word count target is needed.", "priority": "Editorial review"}, {"id": "generic-anchor-text", "severity": "Low", "message": "Some links in the content use generic text such as \"click here\", which says nothing about where they lead.", "evidence": "1 link(s): \"Click here\" to https://trail.example/test", "count": 1, "action": "Name the destination in the link itself. Check whether it makes sense outside the paragraph.", "priority": "Polish"}], "not_checked": [{"id": "noindex-header", "reason": "no response headers were supplied"}, {"id": "charset-mismatch", "reason": "no response headers were supplied"}], "thresholds": {"title_min_chars": 30, "title_max_chars": 60, "meta_description_min_chars": 120, "meta_description_max_chars": 160, "url_max_chars": 100, "html_max_bytes": 2000000, "thin_content_min_words": 200, "dom_max_depth": 32, "dom_max_children": 60, "title_relevance_min": 0.3, "description_relevance_min": 0.2, "relevance_min_words": 50, "evidence_max_chars": 200}, "summary": {"Critical": 0, "High": 0, "Medium": 6, "Low": 1, "total": 7, "checks_run": 47}, "created": "2026-12-22T19:22:23+00:00", "google_search": {"source": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide", "review": ["Check meta_robots for a snippet restriction. Confirm the crawler scope and publishing intent before making changes. Observed robots: max-snippet:0", "Response headers were unavailable. Check X-Robots-Tag on the published URL."], "manual": [["Search eligibility", "Inspect this URL in Search Console. Confirm indexing, the selected canonical, snippet eligibility and inclusion in Search generative AI features. A successful fetch alone cannot establish these."], ["Original value", "What can a reader learn here that only you can provide? Add a firsthand example, original photo, test result or transparent method where useful. Identify who did the work."], ["Findability", "Follow a descriptive internal link to this page on a phone. Verify that the main answer is visible in rendered text and that useful images have context."], ["Business details", "For local businesses or stores, compare visible hours, stock, pricing and contact details with Business Profile or Merchant Center. Correct conflicting facts at their source."], ["Measure results", "Compare equivalent periods in Search Console. Review clicks, impressions and CTR by page alongside conversions. Check query groups and impression share where available, allowing for seasonality."], ["Avoid busywork", "Google does not require llms.txt, special AI schema or tiny content chunks. Avoid mass-producing query variations. Use accurate structured data for applicable rich results."]]}}
+const $=id=>document.getElementById(id)
+const reports=[sample],tabs=[...document.querySelectorAll('nav button')]
+let current=sample, section=0, filter='All', baseline=null
+const colors={Critical:'#ff8f87',High:'#ffb185',Medium:'#ffd77b',Low:'#9acbf5'}
+function el(tag,txt,cls,parent){
+ const node=document.createElement(tag)
+ node.textContent=txt??'';if(cls)node.className=cls
+ if(parent)parent.append(node)
+ return node
+}
+const box=$('content')
+function card(title,body,cls=''){
+ const div=el('article','','card '+cls,box)
+ el('h3',title,'',div);el('p',body,'',div);return div
+}
+function options(select,entries,value){
+ select.replaceChildren()
+ entries.forEach(([v,t])=>{const opt=el('option',t,'',select);opt.value=v})
+ select.value=value
+}
+function label(r){return r===sample?'Example':r.url+' · '+new Date(r.created).toLocaleString()}
+function show(r){
+ current=r;filter='All';baseline=null
+ const f=r.facts
+ $('title').textContent=new URL(r.url).hostname
+ $('kind').textContent=r===sample?'Example':r.source==='quick'?'Offline · 8 checks':r.source==='file'?'Saved HTML':'Page review'
+ $('meta').textContent=(r===sample?'Illustrative report':new Date(r.created).toLocaleString())+' · '+r.not_checked.length+' skipped'
+ $('address').textContent=r.url;$('headline').textContent=f.title||'No title found'
+ $('description').textContent=f.meta_description||'No meta description found. Google may select text from the page.'
+ $('count').textContent=r.findings.length
+ $('checks').textContent='findings from '+r.summary.checks_run+' checks'
+ $('bar').replaceChildren();$('legend').replaceChildren()
+ for(const [key,color] of Object.entries(colors)){
+   const n=r.findings.filter(x=>x.severity===key).length
+   if(n){const bar=el('span','','',$('bar'));bar.style.flex=n;bar.style.background=color}
+   const line=el('span',key+' '+n,'',$('legend'))
+   const dot=el('i','','dot');dot.style.background=color;line.prepend(dot)
+ }
+ $('history').hidden=reports.length===1
+ options($('history'),reports.map((x,i)=>[i,label(x)]).reverse(),reports.indexOf(r))
+ tabs[1].textContent='Google AI search'+(r.google_search?.review?.length?' •':'')
+ paint(0)
+}
+function paint(i){
+ section=i;box.replaceChildren()
+ tabs.forEach((t,j)=>t.setAttribute('aria-selected',i===j))
+ const r=current
+ if(r.facts.body_truncated)card('Partial response','Check the full page before acting on missing elements.','warn')
+ if(i===0){
+  const top=el('div','','row',box);el('h2','What to review','',top)
+  const pick=el('select','','micro right',top);pick.setAttribute('aria-label','Severity')
+  options(pick,['All',...Object.keys(colors)].map(k=>[k,k==='All'?'All priorities':k]),filter)
+  pick.onchange=()=>{filter=pick.value;paint(0);box.querySelector('select').focus()}
+  if(r.google_search?.review?.some(x=>String(x).includes('snippet restriction'))){
+    const note=card('Check snippet settings','The source mentions a snippet restriction. Confirm its scope before changing it.','warn')
+    const jump=el('button','Review Google AI search →','micro',note)
+    jump.style.marginTop='10px';jump.onclick=()=>{paint(1);tabs[1].focus()}
+  }
+  const found=r.findings.filter(x=>filter==='All'||x.severity===filter)
+  if(!found.length)card('No matching findings','Check coverage and manual review items before drawing conclusions.')
+  found.forEach((f,n)=>{
+    const d=el('details','','',box);d.open=n===0
+    const s=el('summary','','',d);el('span',f.severity,'chip '+f.severity,s)
+    el('span',f.id.replaceAll('-',' ').replace(/^./,x=>x.toUpperCase()),'',s)
+    const area=el('div','','inside',d);el('p',f.message,'',area)
+    el('p',String(f.evidence),'evidence',area)
+    el('h3',f.priority||'Next step','',area)
+    el('p',f.action||'Verify in the published page and rerun after editing.','',area)
+  })
+ }else if(i===1){
+  const g=r.google_search
+  if(!g)card('Older report','Run a new review for snippet checks and the Google checklist.')
+  else{
+   el('h2','Automated observations','',box)
+   if(!g.review.length)card('No restriction flagged in the inspected fields','This cannot establish eligibility or predict citations. Confirm indexing and snippet settings separately.')
+   g.review.forEach(x=>card('Check before publishing',x,'warn'))
+   el('h2','Manual review','',box)
+   g.manual.forEach(([k,v])=>card(k,v))
+  }
+  const a=el('a','Read Google’s AI optimization guide ↗','',box)
+  a.href='https://developers.google.com/search/docs/fundamentals/ai-optimization-guide';a.target='_blank';a.rel='noopener noreferrer'
+ }else if(i===2){
+  const older=reports.filter(x=>x!==sample&&r!==sample&&x!==r&&x.url===r.url&&x.source===r.source&&x.headers_available===r.headers_available&&JSON.stringify(x.thresholds)===JSON.stringify(r.thresholds)&&!x.facts.body_truncated&&!r.facts.body_truncated&&Date.parse(x.created)<=Date.parse(r.created)).sort((a,b)=>Date.parse(b.created)-Date.parse(a.created))
+  let diff=r.changes
+  if(older.length){
+    const sel=el('select','','micro',box);sel.style.maxWidth='100%';sel.setAttribute('aria-label','Earlier review')
+    options(sel,older.map((o,i)=>[i,'Compare with '+new Date(o.created).toLocaleString()]),baseline||0)
+    sel.onchange=()=>{baseline=Number(sel.value);paint(2)}
+    const old=older[baseline||0], ids=x=>x.findings.map(f=>f.id),a=ids(old),b=ids(r)
+    const skip=new Set([...old.not_checked,...r.not_checked].map(f=>f.id))
+    diff={'New':b.filter(x=>!a.includes(x)&&!skip.has(x)),'Still present':b.filter(x=>a.includes(x)),'No longer detected':a.filter(x=>!b.includes(x)&&!skip.has(x)),'Coverage changed':[...skip].filter(x=>a.includes(x)!==b.includes(x))}
+  }
+  if(older.length){
+    const previous=older[baseline||0]
+    if(previous.google_search && r.google_search && JSON.stringify(previous.google_search.review)!==JSON.stringify(r.google_search.review)){
+      card('Google AI search observations changed','Earlier review — '+(previous.google_search.review.join(' ')||'No warnings')+' • Selected review — '+(r.google_search.review.join(' ')||'No warnings'),'warn')
+    }
+  }
+  if(!diff)card('Compare two reviews','Run the page again or import two JSON reports. Examples are excluded. Select the later review. The URL, source, header availability and thresholds must match. Truncated pages cannot be compared.')
+  else {el('p','Compares finding IDs. A change in counts or wording may require manual review.','',box);Object.entries(diff).forEach(([k,v])=>card(k+' · '+v.length,v.join(', ')||'None'))}
+ }else{
+  card('What ran',r.summary.checks_run+' source checks. '+(r.headers_available?'Response headers included.':'No response headers supplied.')+' Rendered JavaScript, field performance and search rankings were not tested.')
+  card('Canonical URL',r.facts.canonical||'None detected')
+  card('Robots directives',[r.facts.meta_robots,r.facts.x_robots_tag].filter(Boolean).join(' · ')||'None in available fields')
+  r.not_checked.forEach(x=>card('Skipped · '+x.id,x.reason))
+ }
+}
+function add(r){
+ if(!/^https?:$/.test(new URL(r.url).protocol)||!r.facts||!Number.isFinite(r.summary?.checks_run)||
+   !Array.isArray(r.findings)||!r.findings.every(x=>typeof x.id==='string'&&Object.hasOwn(colors,x.severity))||
+   !Array.isArray(r.not_checked)||!r.not_checked.every(x=>typeof x.id==='string')||
+   (r.google_search&&(!Array.isArray(r.google_search.review)||!Array.isArray(r.google_search.manual)||!r.google_search.manual.every(Array.isArray)))||
+   (r.changes&&!Object.values(r.changes).every(Array.isArray)))throw Error('Invalid report')
+ reports.push(r);show(r)
+}
+tabs.forEach((btn,i)=>btn.onclick=()=>paint(i))
+$('demo').onclick=()=>{$('notice').textContent='';show(sample)}
+$('history').onchange=()=>show(reports[Number($('history').value)])
+$('load').onchange=async()=>{
+ $('notice').textContent=''
+ try{
+  const files=[...$('load').files]
+  const batch=await Promise.all(files.map(async file=>{if(file.size>4000000)throw Error();return JSON.parse(await file.text())}))
+  batch.sort((a,b)=>Date.parse(a.created)-Date.parse(b.created)).forEach(add)
+ }catch{$('notice').textContent='Choose review.json files from this toolkit, each under 4 MB.'}
+ $('load').value=''
+}
+$('save').onclick=()=>{
+ const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(current,null,2)],{type:'application/json'}))
+ a.download='review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('print').onclick=()=>{
+ const old=section,prev=filter
+ const nodes=[]
+ filter='All'
+ for(let i=0;i<4;i++){
+  paint(i);box.querySelectorAll('details').forEach(d=>d.open=true)
+  nodes.push(el('h2',tabs[i].textContent),...box.children)
+ }
+ box.replaceChildren(...nodes);window.print();filter=prev;paint(old)
+}
+// Inert template parsing keeps imported scripts, images and links disconnected.
+function quick(url,html){
+ const parsed=new URL(url)
+ if(!['http:','https:'].includes(parsed.protocol)||parsed.username||parsed.password)throw Error('Use a public HTTP or HTTPS page address.')
+ const template=document.createElement('template')
+ template.innerHTML=html
+ const doc=template.content, text=q=>(doc.querySelector(q)?.textContent||'').trim()
+ const meta=name=>doc.querySelector('meta[name="'+name+'" i]')?.content||''
+ const title=text('title'),desc=meta('description'),canonical=doc.querySelector('link[rel~="canonical" i]')?.getAttribute('href')||''
+ const directives=[...doc.querySelectorAll('meta[name="robots" i],meta[name="googlebot" i]')].map(x=>x.content).join(', ')
+ const findings=[],review=[],missing=doc.querySelectorAll('img:not([alt])').length
+ let checks_run=0
+ function check(flag,id,severity,message,evidence,action){
+   checks_run++
+   if(flag)findings.push({id,severity,message,evidence,action})
+ }
+ const noindex=/(?:^|[,\s])(none|noindex)(?=$|[,\s])/i.test(directives)
+ check(noindex,'noindex','Critical','An indexing restriction appears in the source.',directives,'Confirm whether public indexing is intended before changing it.')
+ check(!title,'missing-title','High','A page title was not found.','Missing or blank title','Describe this page in a unique title.')
+ check(!meta('viewport'),'missing-viewport','Medium','Viewport settings were not found.','Missing viewport content','Set device width and check the page on a phone.')
+ check(!text('h1'),'missing-h1','Medium','The first main heading is missing or empty.','No first H1 text','Give readers a descriptive main heading.')
+ check(!desc.trim(),'missing-meta-description','Medium','No description was found.','Missing or blank description','Summarize the main answer or offer in plain language.')
+ check(!canonical,'missing-canonical','Medium','No canonical link was found.','Missing canonical URL','If duplicates exist, identify the preferred address and verify it in Search Console.')
+ check(missing,'images-missing-alt','Medium','Images lack alternative text attributes.',missing+' without alt','Describe informative images and use an empty alternative for decorative ones.')
+ check(!doc.querySelector('meta[property="og:image" i]'),'missing-og-image','Low','No social preview image was found.','No og:image','If sharing matters, add a representative image and test the preview.')
+ if(noindex)review.push('Confirm the intended indexing restriction.')
+ if(/\bnosnippet\b|max-snippet\s*:\s*0\b/i.test(directives))review.push('Check the snippet restriction in '+directives)
+ review.push('Response headers were unavailable. Verify X-Robots-Tag on the live page.')
+ return {url:parsed.href,created:new Date().toISOString(),source:'quick',facts:{title,meta_description:desc,canonical,meta_robots:directives},headers_available:false,thresholds:{mode:'quick-v1'},summary:{checks_run,total:findings.length},findings,not_checked:[{id:'response headers',reason:'Saved HTML only. Use the installed toolkit for the full check set.'}],google_search:{...sample.google_search,review}}
+}
+
+{
+ if(!live){
+   $('file').required=true
+   $('go').textContent='Review file →'
+   $('url').placeholder='Original URL of saved page'
+ }
+
+ $('scan').hidden=false
+ $('lead').textContent=!live?'Choose a saved HTML file and its page address for 8 offline checks, or import a full review.json. Files stay in this tab.':'Check a public page or pair its address with saved HTML for an offline review.'
+ $('file').oninvalid=()=>{$('notice').textContent='Select a saved HTML file to run offline checks.'}
+ $('file').onchange=()=>{
+  const file=$('file').files[0]
+  $('clear').hidden=!file
+  $('fileLabel').textContent=file?file.name.slice(0,24):'+ Saved HTML'
+ }
+ $('clear').onclick=()=>{$('file').value='';$('file').onchange()}
+ $('scan').onsubmit=async e=>{
+  e.preventDefault()
+  $('go').disabled=true;$('go').textContent='Checking…'
+  $('notice').textContent='Running page checks. The previous report stays visible until this finishes.'
+  try{
+   let url=$('url').value.trim()
+   if(!url.includes('://'))url='https://'+url
+   const data={url},file=$('file').files[0]
+   if(file){if(file.size>3000000)throw Error('Choose a file smaller than 3 MB.');data.html=await file.text()}
+   if(!live){
+     if(!file || !/<[a-z][^>]*>/i.test(data.html))throw Error('Select a saved HTML page first.')
+     add(quick(url,data.html));$('notice').textContent='';return
+   }
+   const res=await fetch('/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+   const result=await res.json()
+   if(!res.ok)throw Error(result.error)
+   add(result);$('notice').textContent=''
+  }catch(err){$('notice').textContent=err.message||'Review failed. Try again.'}
+  finally{$('go').disabled=false;$('go').textContent=live?'Run review →':'Review file →'}
+ }
+}
+show(sample)
+</script></body></html>

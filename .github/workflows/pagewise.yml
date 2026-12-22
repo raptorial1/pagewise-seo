@@ -1,0 +1,27 @@
+name: Pagewise CLI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Check generated Codex definitions
+        run: |
+          python3 bridge/sync.py
+          test -z "$(git status --porcelain -- .codex/agents .agents/skills)"
+      - name: Test CLI against saved HTML
+        run: |
+          ./seo setup --skip-browser
+          ./seo doctor
+          python3 -m unittest discover -s bridge
+          ./seo review https://trail.example/field-notes --file examples/field-notes.html --out output/sample
+          test -s output/sample/review.html
+          test -s output/sample/review.json
